@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:mio_app/bloc/cards/cards_bloc.dart';
 import 'package:mio_app/theme/app_theme.dart';
 import 'package:mio_app/view/screens/cards_screen.dart';
 import 'package:mio_app/view/screens/home_screen.dart';
 
 void main() {
-  runApp(const App());
+  runApp(BlocProvider(create: (context) => CardsBloc(), child: const App()));
 }
 
 /// Root of the app, with the route table.

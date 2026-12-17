@@ -52,10 +52,7 @@ class _NewCardFormState extends State<NewCardForm> {
               decoration: const InputDecoration(labelText: 'Titular'),
             ),
           ),
-          IconButton(
-            icon: const Icon(Icons.add),
-            onPressed: () => _submit(),
-          ),
+          IconButton(icon: const Icon(Icons.add), onPressed: () => _submit()),
         ],
       ),
     );
