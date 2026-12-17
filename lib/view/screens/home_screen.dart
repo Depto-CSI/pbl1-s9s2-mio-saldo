@@ -19,9 +19,19 @@ class HomeScreen extends StatelessWidget {
         ),
       ),
       body: Center(
-        child: FilledButton(
-          onPressed: () => Navigator.pushNamed(context, '/cards'),
-          child: const Text('Mis tarjetas'),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            FilledButton(
+              onPressed: () => Navigator.pushNamed(context, '/balance'),
+              child: const Text('Saldo y viajes'),
+            ),
+            const SizedBox(height: 12),
+            OutlinedButton(
+              onPressed: () => Navigator.pushNamed(context, '/cards'),
+              child: const Text('Mis tarjetas'),
+            ),
+          ],
         ),
       ),
     );

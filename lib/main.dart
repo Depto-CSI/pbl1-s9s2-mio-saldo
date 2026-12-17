@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:mio_app/bloc/cards/cards_bloc.dart';
 import 'package:mio_app/theme/app_theme.dart';
+import 'package:mio_app/view/screens/balance_screen.dart';
 import 'package:mio_app/view/screens/cards_screen.dart';
 import 'package:mio_app/view/screens/home_screen.dart';
 
@@ -23,6 +24,7 @@ class App extends StatelessWidget {
       routes: {
         '/': (context) => const HomeScreen(),
         '/cards': (context) => const CardsScreen(),
+        '/balance': (context) => const BalanceScreen(),
       },
     );
   }
